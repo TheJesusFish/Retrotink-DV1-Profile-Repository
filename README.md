@@ -6,30 +6,26 @@ This repository is a collection of Tink4K profiles that have been cropped and sc
 **Note: The profiles style were created and maintained by the amazing creators in the Retrotink community. The only thing the author of this repo has done is crop and scale them for the MiSTer's DV1 feature**
 
 ## Installation
-### Monthly Pack
-Unzip the pack into the profile/DV1 folder on your Retrotink 4K's SD Card.
+Download the Source.zip in the release post, choose whatever set you want to use, and copy that folder's profiles into the /profiles/DV1 directory of your RetroTink SD card. Then turn on **Auto-Load DV1** in the profile menu.
 
-Make sure your MiSTer has `direct_video=1` enabled in your MiSTer.ini and that **Auto-Load DV1** Profiles is set to **ON** in the Retrotink's Profile Menu.
-
-**These profiles require Tink4K firmware 1.72.0 or later and should be compatible with both the CE and Pro models (although you won't get rotation on the CE).**
+**These profiles require Tink4K firmware 1.72.0 or later and should be compatible with the 6X, CE and Pro models (although you won't get rotation on the CE).**
 
 ## Flavors
-### Monthly Pack
+### Standard Packs
 - [Kuro Houou's JVC D Series](https://drive.google.com/drive/folders/1zxQqn36P6QPx3mu83SuNplTbbwID1YA2) profile used for Console Games
 - [Kuro Houou's Sony PVM 20L5](https://drive.google.com/drive/folders/1zxQqn36P6QPx3mu83SuNplTbbwID1YA2) profile used for Arcade Games
 - [Billgonzo's GBA 13x](https://drive.google.com/file/d/1ufSYAiScmM7nV4Y4fwtUBcxVMxxL-RrZ/view?usp=drive_link) profile for GBA
 - [Billgonzo's GBC 15x](https://drive.google.com/file/d/1ufSYAiScmM7nV4Y4fwtUBcxVMxxL-RrZ/view?usp=drive_link) profile for GBC
 - [Fox 83's HDMI LCD](https://discord.com/channels/930567895069642762/1284516597523812364/1381670548861485106) profile for Gameboy
 - VRR (Both VESA and Freesync Sets)
-- True VRR (with a fallback to Gunlock)
-- Target Decimation Set to 1600 for all console profiles.
+- True VRR (with a fallback to Genlock)
 
 ### Full Sets
 - [Kuro Houou's JVC D Series](https://drive.google.com/drive/folders/1zxQqn36P6QPx3mu83SuNplTbbwID1YA2)
 - [Kuro Houou's Sony PVM 20L5](https://drive.google.com/drive/folders/1zxQqn36P6QPx3mu83SuNplTbbwID1YA2)
 - [Kuro Houou's Sony KV-FV310](https://drive.google.com/drive/folders/1zxQqn36P6QPx3mu83SuNplTbbwID1YA2)
-
-More soon...
+- [Kuro Houou's Sony KV-FV310 EC+SR](https://drive.google.com/drive/folders/1zxQqn36P6QPx3mu83SuNplTbbwID1YA2)
+- Dead Stock
 
 ## FAQ
 
